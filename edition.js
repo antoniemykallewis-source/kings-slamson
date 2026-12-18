@@ -20,6 +20,11 @@
   addEventListener('scroll', where, {passive:true})
   addEventListener('load', where)
   where()
+  const listen = document.querySelector('.listen-btn')
+  const syncLabel = () => {
+    listen.querySelector('span').textContent = (active===listen && !sound.paused) ? 'Pause Kenny Caraway' : 'Play Kenny Caraway'
+  }
+  sound.onpause = sound.onplaying = syncLabel
   function stop() {
     sound.pause()
     if (active) {
@@ -49,7 +54,6 @@
   box.oncancel=()=>{media.replaceChildren()}
   box.onclose=()=>{
     media.replaceChildren()
-    if (location.hash==='#film') history.replaceState(null,'',location.pathname+location.search)
     syncWidth()
   }
   box.onclick=e=>{if(e.target===box)close()}
@@ -68,12 +72,10 @@
     pic.onkeydown=e=>{if (e.key==='Enter'||e.key===' ') {e.preventDefault();pic.click()}}
   })
   const videos={
-    feature:['slamson-30','Slamson Magazine • 0:30','press-run'],
     patrick:['patrick','Dan Patrick • NBC Sports','patrick']
   }
   document.querySelectorAll('[data-video]').forEach(b=>{
     b.setAttribute('aria-haspopup','dialog')
-    if(b.dataset.video==='feature')b.setAttribute('aria-label','Play the 30-second film')
     b.onclick=()=>{
       const [id,title,poster]=videos[b.dataset.video]
       const vid=document.createElement('video')
@@ -141,11 +143,10 @@
     const n=Math.max(0,Math.min(page+(e.key==='ArrowRight'?1:-1),pages.length-1))
     pages[n].scrollIntoView()
   })
-  const fallbacks = {tailor:'colors',sitting:'colors',guards:'archive',case:'archive','two-copies':'print','game-night':'print',release:'print'}
+  const fallbacks = {tailor:'colors',sitting:'colors',guards:'archive',case:'archive','two-copies':'print','game-night':'poster',release:'print'}
   function jump() {
     const wanted=location.hash.slice(1)
-    if (wanted==='film')document.querySelector('.film-btn').click()
-    if (fallbacks[wanted])$(fallbacks[wanted]).scrollIntoView()
+    if (Object.hasOwn(fallbacks,wanted))$(fallbacks[wanted]).scrollIntoView()
   }
   addEventListener('hashchange',jump)
   if(location.hash)jump()

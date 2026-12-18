@@ -1,23 +1,29 @@
-# Slamson Magazine · Darius Acuff Jr.
+# Slamson Magazine · The rookie issue
 
-[**Play the 30-second film**](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#film) · [Open the mood board](https://slamson-acuff-vessel.antonielewis.chatgpt.site/) · [Hear the Iverson comparisons](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#voices)
+[**Open the campaign deck**](https://slamson-acuff-vessel.antonielewis.chatgpt.site/) · [Play the clips](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#voices) · [Six-page PDF](production/Slamson-Acuff-Campaign.pdf)
 
-[![Darius Acuff Jr. for Rookie of the Year. Play the film.](production/cover-spread.jpg)](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#film)
+[![Darius Acuff Jr. for Rookie of the Year. They don’t make them like him anymore.](production/cover-spread.jpg)](https://slamson-acuff-vessel.antonielewis.chatgpt.site/)
 
 In 1999, SLAM asked “Rookie of the Year?” next to Jason Williams. The rookie issue of Slamson brings the question back to Sacramento.
 
-[Five-page deck](production/Slamson-Acuff-Campaign.pdf) · [The suit cover](production/No-05-A.pdf) · [The jersey cover](production/No-05-B.pdf) · [Sources and credits](https://slamson-acuff-vessel.antonielewis.chatgpt.site/research.html)
+[At the counter](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#print) · [Inside the issue](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#poster) · [The suit](production/No-05-A.pdf) · [The jersey](production/No-05-B.pdf) · [The pull-out poster](production/Slamson-Foldout.pdf)
 
-### Clips
+## Darius by name
 
-The [player](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#voices) includes the original YouTube embeds. These files play individually in a browser.
+All five of these radio excerpts include Darius Acuff’s name and a reference to Iverson. Allen Stiles is comparing rookie stats.
 
-- [Kenny Caraway · 11 seconds](https://slamson-acuff-vessel.antonielewis.chatgpt.site/media/caraway.mp3)
-- [Dan Patrick · 12 seconds](https://slamson-acuff-vessel.antonielewis.chatgpt.site/media/patrick.mp4)
-- [Sam Amico · 10 seconds](https://slamson-acuff-vessel.antonielewis.chatgpt.site/media/amico.mp3)
-- [Vernon Maxwell · 10 seconds](https://slamson-acuff-vessel.antonielewis.chatgpt.site/media/maxwell.mp3)
-- [Matt Barnes on rookie shot volume · 10 seconds](https://slamson-acuff-vessel.antonielewis.chatgpt.site/media/barnes.mp3)
+- [Kenny Caraway · Iverson reincarnated · 15s](https://slamson-acuff-vessel.antonielewis.chatgpt.site/media/kc-iverson.mp3)
+- [Sam Amico · The closest I’ve seen · 10s](https://slamson-acuff-vessel.antonielewis.chatgpt.site/media/amico.mp3)
+- [Matt George · The AI comparisons · 13s](https://slamson-acuff-vessel.antonielewis.chatgpt.site/media/george.mp3)
+- [Allen Stiles · The rookie list · 15s](https://slamson-acuff-vessel.antonielewis.chatgpt.site/media/stiles.mp3)
+- [Kenny Caraway · Right here in Sacramento · 11s](https://slamson-acuff-vessel.antonielewis.chatgpt.site/media/caraway.mp3)
 
-The static deck runs from this directory with `python3 -m http.server 8000`. The live link uses a separate deployment of the site files. Editing GitHub alone will not update that link. Commentary and photographs are included for creative review. Clear usage before campaign release.
+### More comparisons
+
+[Dan Patrick · 12s](https://slamson-acuff-vessel.antonielewis.chatgpt.site/media/patrick.mp4) · [Vernon Maxwell · 10s](https://slamson-acuff-vessel.antonielewis.chatgpt.site/media/maxwell.mp3) · [Matt Barnes on shot attempts · 10s](https://slamson-acuff-vessel.antonielewis.chatgpt.site/media/barnes.mp3)
+
+[Sources, timecodes and credits](https://slamson-acuff-vessel.antonielewis.chatgpt.site/research.html)
+
+The static deck runs from this directory with `python3 -m http.server 8000`. The live link uses a separate deployment. The suit portrait, tunnel, counter and open magazine are AI-assisted concept images. Clear photography, broadcasts and marks before campaign use.
 
 Powered by Vessel Archive.

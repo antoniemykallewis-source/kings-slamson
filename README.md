@@ -1,27 +1,23 @@
-# Slamson Magazine · The Rookie Issue
+# Slamson Magazine · Darius Acuff Jr.
 
-[**Open the campaign deck**](https://slamson-acuff-vessel.antonielewis.chatgpt.site) · [Mood board](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#colors) · [Research and sound references](https://slamson-acuff-vessel.antonielewis.chatgpt.site/research.html)
+[**Play the 30-second film**](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#film) · [Open the mood board](https://slamson-acuff-vessel.antonielewis.chatgpt.site/) · [Hear the Iverson comparisons](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#voices)
 
-[![They don’t make them like him anymore. Darius Acuff Jr. in the rookie issue of Slamson Magazine.](production/cover-spread.jpg)](https://slamson-acuff-vessel.antonielewis.chatgpt.site)
+[![Darius Acuff Jr. for Rookie of the Year. Play the film.](production/cover-spread.jpg)](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#film)
 
-A Sacramento kid buys two copies of the same magazine. One goes in a sleeve. The other goes on the wall.
+In 1999, SLAM asked “Rookie of the Year?” next to Jason Williams. The rookie issue of Slamson brings the question back to Sacramento.
 
-A Rookie of the Year campaign proposal for Darius Acuff Jr. by Vessel Archive, built around Sacramento’s own basketball print history. The issue number is his jersey number. The first three digits of the barcode are 916.
+[The suit cover](production/No-05-A.pdf) · [The jersey cover](production/No-05-B.pdf) · [Sources and credits](https://slamson-acuff-vessel.antonielewis.chatgpt.site/research.html)
 
-### Inside the issue
+### Clips
 
-- [The 1999 Jason Williams cover and its predecessors](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#archive)
-- [Wardrobe and studio photography](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#tailor)
-- [The 30-second film](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#film)
-- [Game week and the arena reveal](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#release)
-- [Crew notes](production/Shoot-notes.md) · [Cover study](production/Slamson-No-05.pdf) · [Foldout study](production/Slamson-Foldout.pdf)
+The [player](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#voices) includes the original YouTube embeds. These files play individually in a browser.
 
-### Viewing and editing
+- [Kenny Caraway · 11 seconds](https://slamson-acuff-vessel.antonielewis.chatgpt.site/media/caraway.mp3)
+- [Dan Patrick · 12 seconds](https://slamson-acuff-vessel.antonielewis.chatgpt.site/media/patrick.mp4)
+- [Sam Amico · 10 seconds](https://slamson-acuff-vessel.antonielewis.chatgpt.site/media/amico.mp3)
+- [Vernon Maxwell · 10 seconds](https://slamson-acuff-vessel.antonielewis.chatgpt.site/media/maxwell.mp3)
+- [Matt Barnes on rookie shot volume · 10 seconds](https://slamson-acuff-vessel.antonielewis.chatgpt.site/media/barnes.mp3)
 
-On desktop, use the arrow keys, the mouse wheel or Contents. On a phone, scroll, swipe or choose a spread. Select any main photograph to enlarge it.
+The static deck runs from this directory with `python3 -m http.server 8000`. The live link uses a separate deployment of the site files. Editing GitHub alone will not update that link. Commentary and photographs are included for creative review. Clear usage before campaign release.
 
-The presentation is static. Open `index.html` directly or serve this folder with `python3 -m http.server 8000`. No build, tracking scripts, remote fonts or API keys are required. The main presentation lives in `index.html`. Edit the archive links and credits in `research.html`. The public presentation is a separate deployment of these same site files. A GitHub commit alone does not update the hosted copy.
-
-### Credits
-
-Creative direction and magazine studies by Vessel Archive. The portraits and set studies are AI-assisted concepts. Game photographs, historical covers, logos and archive material are credited in the [reference library](https://slamson-acuff-vessel.antonielewis.chatgpt.site/research.html). The linked programs belong to the original broadcasters. This proposal is for creative review. A final release requires approved photography, usage permissions and a game-day statistics check.
+Powered by Vessel Archive.

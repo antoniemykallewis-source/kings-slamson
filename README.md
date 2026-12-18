@@ -6,7 +6,7 @@
 
 In 1999, SLAM asked “Rookie of the Year?” next to Jason Williams. The rookie issue of Slamson brings the question back to Sacramento.
 
-[The suit cover](production/No-05-A.pdf) · [The jersey cover](production/No-05-B.pdf) · [Sources and credits](https://slamson-acuff-vessel.antonielewis.chatgpt.site/research.html)
+[Five-page deck](production/Slamson-Acuff-Campaign.pdf) · [The suit cover](production/No-05-A.pdf) · [The jersey cover](production/No-05-B.pdf) · [Sources and credits](https://slamson-acuff-vessel.antonielewis.chatgpt.site/research.html)
 
 ### Clips
 

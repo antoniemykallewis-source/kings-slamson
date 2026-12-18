@@ -1,12 +1,20 @@
 # Slamson Magazine · The rookie issue
 
-[**Open the campaign deck**](https://slamson-acuff-vessel.antonielewis.chatgpt.site/) · [Play the clips](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#voices) · [Six-page PDF](production/Slamson-Acuff-Campaign.pdf)
+[**Open the campaign deck**](https://slamson-acuff-vessel.antonielewis.chatgpt.site/) · [Play the clips](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#voices) · [Mood board](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#moodboard) · [Full deck PDF](production/Slamson-Acuff-Campaign.pdf)
 
 [![Darius Acuff Jr. for Rookie of the Year. They don’t make them like him anymore.](production/cover-spread.jpg)](https://slamson-acuff-vessel.antonielewis.chatgpt.site/)
 
 In 1999, SLAM asked “Rookie of the Year?” next to Jason Williams. The rookie issue of Slamson brings the question back to Sacramento.
 
 [At the counter](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#print) · [Inside the issue](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#poster) · [The suit](production/No-05-A.pdf) · [The jersey](production/No-05-B.pdf) · [The pull-out poster](production/Slamson-Foldout.pdf)
+
+## Bring that nostalgia back.
+
+[Open the interactive board](https://slamson-acuff-vessel.antonielewis.chatgpt.site/#moodboard) · [Mood board PDF](production/Slamson-Mood-Board.pdf) · [Image credits and research](https://slamson-acuff-vessel.antonielewis.chatgpt.site/research.html#board-sources)
+
+Flip through four mixes of ’90s basketball, music, fashion, ads and lettering. Open a reference for the story and a direction for Acuff. Arrow keys or a swipe move through the collection. Try a cover line across 16 typefaces under **Type**.
+
+**Save** keeps a selection in this browser. Use **Saved** and **Copy link** to share the chosen references. The link includes only reference IDs. The typefaces are suggestions for Slamson. [Font licenses](assets/type/LICENSES.txt).
 
 ## Darius by name
 

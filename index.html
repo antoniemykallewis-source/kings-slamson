@@ -15,6 +15,9 @@
 <link rel="stylesheet" href="edition.css">
 <link rel="stylesheet" href="screen.css" media="screen">
 <script src="edition.js" defer></script>
+<link rel="stylesheet" href="moodboard.css">
+<script src="collection.js" defer></script>
+<script src="moodboard.js" defer></script>
 </head>
 <body>
 <main>
@@ -104,11 +107,70 @@
      <button data-yt="oTbFvyp0ZBg" data-start="65" data-end="78" data-title="Sam Amick  •  “Could be Allen Iverson, could be Jalen Brunson.”" class="yt"><img src="assets/amick.jpg" alt="Sam Amick on Iverson and Brunson"><i></i><span>Sam Amick</span></button>
     </div>
   </div>
-  <footer><a href="research.html" target="_blank" rel="noopener">Sources &amp; credits</a><span>Powered by <img src="assets/logo-white.svg" alt="Vessel Archive"></span></footer>
  </div>
 </section>
+<section id="moodboard" class="paper" aria-labelledby="board-name" data-title="Bring that nostalgia back">
+ <div class="board-pad">
+  <div class="board-top">
+   <div>
+    <div class="board-kicker">Slamson<span> Magazine</span> &nbsp; • &nbsp; Mood board</div>
+    <h2 id="board-name">Bring that <span>nostalgia <em>back.</em></span></h2>
+   </div>
+   <div class="mix-controls" id="mix-controls">
+    <button id="prev-mix" aria-label="Previous mix"><svg viewBox="0 0 32 20" aria-hidden="true"><path d="M31 10H2M11 1L2 10L11 19"/></svg></button>
+    <span id="mix-no" aria-live="polite">01 / 04</span>
+    <button id="next-mix" aria-label="Next mix"><svg viewBox="0 0 32 20" aria-hidden="true"><path d="M1 10H30M21 1L30 10L21 19"/></svg></button>
+   </div>
+   <button id="flip" class="board-action" hidden>Flip through</button>
+  </div>
+  <div class="board-tabs" role="group" aria-label="Filter the mood board">
+   <button data-board="mix" aria-pressed="true">Mix</button>
+   <button data-board="hoops" aria-pressed="false">Hoops</button>
+   <button data-board="hiphop" aria-pressed="false">Hip-hop</button>
+   <button data-board="pop" aria-pressed="false">Pop culture</button>
+   <button data-board="type" aria-pressed="false">Type</button>
+   <button data-board="saved" aria-pressed="false">Saved <span id="n-saved">0</span></button>
+  </div>
+  <div class="try-type" id="try-type" hidden>
+    <label for="try-text">Try a headline</label><input id="try-text" placeholder="Slamson" autocomplete="off" maxlength="36" spellcheck="false"><button id="reset-type">Reset</button>
+  </div>
+  <div class="picks-options" id="picks-options" hidden>
+   <span id="saved-note"></span><button id="share-board" class="board-action">Copy link</button>
+   <input readonly id="pick-link" aria-label="Link to this selection" hidden>
+  </div>
+  <div id="board-art" aria-label="Reference images and type samples"></div>
+  <div class="board-end">
+   <span id="board-hint" aria-live="polite">Tap a reference for the story.</span>
+   <a href="production/Slamson-Mood-Board.pdf" target="_blank" rel="noopener">Board PDF</a>
+  </div>
+  <noscript>Turn on JavaScript to browse, or open the mood board PDF above.</noscript>
+ </div>
+ <footer><a href="research.html" target="_blank" rel="noopener">Sources &amp; credits</a><span>Powered by <img src="assets/logo-white.svg" alt="Vessel Archive"></span></footer>
+</section>
 </main>
-<nav aria-label="Campaign sections"><a href="#cover">Cover</a><a href="#archive">’99</a><a href="#colors">The look</a><a href="#print">Counter</a><a href="#poster">Poster</a><a href="#voices">Clips</a></nav>
+<nav aria-label="Campaign sections"><a href="#cover">Cover</a><a href="#archive">’99</a><a href="#colors">The look</a><a href="#print">Counter</a><a href="#poster">Poster</a><a href="#voices">Clips</a><a href="#moodboard">Board</a></nav>
 <dialog id="lightbox" aria-labelledby="name"><div class="topline"><span id="name"></span><button id="dismiss" aria-label="Close viewer">Close</button></div><div id="content"></div><div class="source-line"><a id="full" href="#" target="_blank" rel="noopener" hidden>Open original</a></div></dialog>
 
+<dialog id="reference" aria-labelledby="ref-title">
+ <div class="ref-top">
+  <div class="mix-controls">
+   <button id="prev-ref" aria-label="Previous reference"><svg viewBox="0 0 32 20" aria-hidden="true"><path d="M31 10H2M11 1L2 10L11 19"/></svg></button>
+   <span id="ref-no" aria-live="polite"></span>
+   <button id="next-ref" aria-label="Next reference"><svg viewBox="0 0 32 20" aria-hidden="true"><path d="M1 10H30M21 1L30 10L21 19"/></svg></button>
+  </div>
+  <button class="ref-close" aria-label="Close reference" autofocus>Close <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 2L18 18M18 2L2 18"/></svg></button>
+ </div>
+ <div class="ref-body">
+  <div id="ref-image"></div>
+  <div class="ref-copy">
+   <div id="ref-meta"></div>
+   <h3 id="ref-title"></h3>
+   <p id="ref-story"></p>
+   <div id="ref-test" hidden><label for="ref-input">Try a headline</label><input id="ref-input" maxlength="36" spellcheck="false" autocomplete="off"></div>
+   <div class="ref-caption">For Acuff</div>
+   <p id="ref-idea"></p>
+   <div class="ref-options"><button id="save-ref" aria-pressed="false">Save</button><a id="ref-src" target="_blank" rel="noopener">Read the story</a></div>
+  </div>
+ </div>
+</dialog>
 </body></html>

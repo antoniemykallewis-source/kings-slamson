@@ -34,6 +34,7 @@
       active = null
     }
   }
+  document.addEventListener('reference-open',stop)
   function modal(title,src,link,label) {
     stop()
     $('name').textContent=title
@@ -136,7 +137,7 @@
     }
   })
   addEventListener('keydown',e=>{
-    if (box.open || e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey) return
+    if (box.open || $('reference').open || e.target.matches('input') || e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey) return
     if (e.key==='Escape') stop()
     if (!['ArrowRight','ArrowLeft'].includes(e.key))return
     e.preventDefault()

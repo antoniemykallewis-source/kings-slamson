@@ -2,6 +2,7 @@
 @font-face{font-family:Archivo;src:url(assets/fonts/archivo.woff2)}
 @font-face{font-family:Ticket;src:url(assets/fonts/ticket.woff2)}
 @font-face{font-family:SerifVA;src:url(assets/fonts/serif.woff2)}
+@font-face{font-family:Anton;src:url(assets/fonts/anton.woff2)}
 :root{--ink:#0b0b0d;--paper:#f6f7f8;--silver:#c2cad2;--kings-purple:#5b2c81;--gray:#bbbec5;--steel:#707272;--white:#fff}
 *{box-sizing:border-box}
 body,figure,h1,h2,p,button{padding:0;margin:0;font-weight:400}
@@ -85,11 +86,38 @@ footer{left:68px;right:68px;bottom:35px;display:flex;align-items:center;justify-
 footer span{display:flex;align-items:center;gap:15px;font-size:12px;color:#ccc}
 footer img{width:114px;height:auto}
 footer a{text-decoration:underline}
+.ideas h2{left:62px;top:151px;font-size:101px;line-height:.89}
+.ideas h2 em{font-size:1.56em;letter-spacing:-.06em;color:var(--silver)}
+.idea-list{top:62px;right:68px;bottom:85px;width:789px;display:flex;flex-direction:column;justify-content:space-between;margin:0;padding:0;list-style:none;counter-reset:idea}
+.idea-list li{position:relative;padding-left:77px;counter-increment:idea}
+.idea-list li::before{content:counter(idea,decimal-leading-zero);position:absolute;left:0;top:0;font:46px/1 Anton,sans-serif;color:var(--silver)}
+.idea-list h3{font:35px/1.12 Wide,sans-serif;letter-spacing:-.058em;margin:0 0 11px}
+.idea-list p{font-size:26px;line-height:1.21;letter-spacing:-.019em;text-wrap:pretty}
+.aircheck{display:inline-flex;align-items:center;gap:12px;margin-top:12px;padding:9px 15px;font:15px/1.3 Ticket,monospace;text-transform:uppercase;background:var(--paper);color:var(--ink)}
+.aircheck time{font-size:inherit;margin-left:7px}
+.aircheck i{border-width:7px 0 7px 11px}
+.aircheck.playing i{border:0;border-left:4px solid;border-right:4px solid;width:11px;height:14px}
+/* Printed insert. All proportions are relative to the width of the stub. */
+.stub{left:74px;top:528px;width:30em;height:11.6em;transform:rotate(-7deg);display:flex;align-items:stretch;background:var(--silver);color:var(--ink);font:20px/1 Ticket,monospace;text-transform:uppercase}
+.stub-portrait{position:relative;margin:.55em 0 .55em .55em;width:7.8em;overflow:hidden}
+.stub-portrait img{width:21.5em;max-width:none;height:auto;position:absolute;left:-6.42em;top:-5.45em}
+.stub-main{width:16.6em;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.stub-main span:first-child{font:1.14em/1.05 Wide,sans-serif;letter-spacing:-.055em;white-space:nowrap}
+.stub-main b{font:3.79em/1.2 Anton,sans-serif;letter-spacing:-.025em;margin:.025em 0}
+.stub-main span:nth-child(3){background:var(--ink);color:var(--paper);font:1.34em/1.42 Anton,sans-serif;letter-spacing:.18em;padding-left:.18em;width:10.64em;text-align:center}
+.stub-main small{font-size:.7em;letter-spacing:.06em;margin-top:.66em}
+.stub-end{position:relative;border-left:.11em dashed var(--ink);flex:1;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.stub-end::before,.stub-end::after{content:"";position:absolute;left:-.59em;width:1.1em;height:1.1em;border-radius:50%;background:var(--kings-purple)}
+.stub-end::before{top:-.56em}
+.stub-end::after{bottom:-.56em}
+.stub-end span{font-size:.82em;letter-spacing:.015em}
+.stub-end b{font:4.2em/1.38 Anton,sans-serif;color:var(--kings-purple)}
 @page{size:1600px 900px;margin:0}
 @media print{
  section{break-after:page}
  section:last-child{break-after:auto}
- nav,dialog,.listen-btn{display:none!important}
+ nav,dialog,.listen-btn,button.aircheck{display:none!important}
+ .aircheck.pdf-play{position:static;display:inline-block;width:auto;font-size:15px;padding:9px 15px}
  .videos .yt{width:222px}
  .yt img{height:392px}
  .videos .yt img{height:125px}

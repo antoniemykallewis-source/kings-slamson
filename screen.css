@@ -17,6 +17,7 @@ nav a:hover{color:var(--white);border-bottom-color:var(--kings-purple)}
 .paper :focus-visible{outline-color:var(--kings-purple)}
 .violet :focus-visible{outline-color:var(--white)}
 .listen-btn:hover,.yt:hover i{background:var(--paper)}
+.aircheck:hover,.aircheck.playing{background:var(--silver)}
 .track-list button{position:relative}
 .track-list button::after{content:'';position:absolute;bottom:0;left:0;background:var(--silver);height:2px;width:var(--progress,0%)}
 .track-list .playing i{border:0;border-left:6px solid var(--white);border-right:6px solid var(--white);width:18px;height:21px}
@@ -41,7 +42,7 @@ body:has(dialog[open]){overflow:hidden}
 }
 @media (max-width:920px) and (orientation:portrait),(max-width:690px),(max-aspect-ratio:4/5){
  :root{--bar:calc(51px + env(safe-area-inset-bottom,0px))}
- nav{font-size:clamp(9px,2.55vw,14px);gap:0;justify-content:space-evenly}
+ nav{font-size:clamp(8px,2.42vw,14px);gap:0;justify-content:space-evenly}
  nav button{gap:5px}
  nav i{border-width:5px 0 5px 8px}
  section{height:auto}
@@ -106,6 +107,17 @@ body:has(dialog[open]){overflow:hidden}
  .yt i,.videos .yt i{bottom:auto;top:0;width:9vw;height:8vw}
  .yt i:before,.videos .yt i:before{left:3.6vw;top:2.5vw;border-width:1.5vw 0 1.5vw 2.4vw}
  .videos{margin-top:5vw;gap:2vw;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .ideas h2{font-size:9.5vw}
+ .ideas h2 br{display:none}
+ .ideas h2 em{margin-left:.22em;font-size:1.24em}
+ .idea-list{gap:clamp(26px,6.9vw,52px);margin:3vw 0 0}
+ .idea-list li{padding-left:9.6vw}
+ .idea-list li::before{font-size:clamp(23px,6.5vw,50px)}
+ .idea-list h3{font-size:clamp(18px,5.58vw,39px);margin-bottom:2.2vw}
+ .idea-list p{font-size:clamp(16px,4.25vw,26px);line-height:1.32}
+ .aircheck{min-height:44px;font-size:clamp(11px,3.1vw,17px)}
+ .ideas .stub{width:30em;font-size:2.77vw;align-self:center;margin:12vw 0 4vw;transform:rotate(-5deg)}
+ .stub-main small{font-size:.7em}
  footer{margin-top:11vw}
  footer span{font-size:clamp(7px,1.95vw,12px);gap:2.5vw}
  footer img{width:20vw}

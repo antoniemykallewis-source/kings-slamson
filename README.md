@@ -1,6 +1,6 @@
 # Slamson Magazine · The rookie issue
 
-[**Open the campaign deck**](https://antoniemykallewis-source.github.io/kings-slamson/) · [Play the clips](https://antoniemykallewis-source.github.io/kings-slamson/#voices) · [Mood board](https://antoniemykallewis-source.github.io/kings-slamson/#moodboard) · [Full deck PDF](production/Slamson-Acuff-Campaign.pdf)
+[**Open the campaign deck**](https://antoniemykallewis-source.github.io/kings-slamson/) · [Play the clips](https://antoniemykallewis-source.github.io/kings-slamson/#voices) · [Deliverable ideas](https://antoniemykallewis-source.github.io/kings-slamson/?v=ideas06#deliverables) · [Mood board](https://antoniemykallewis-source.github.io/kings-slamson/#moodboard) · [Full deck PDF](production/Slamson-Acuff-Campaign.pdf)
 
 [![Darius Acuff Jr. for Rookie of the Year. They don’t make them like him anymore.](production/cover-spread.jpg)](https://antoniemykallewis-source.github.io/kings-slamson/)
 

@@ -3,32 +3,39 @@ body{padding-bottom:var(--bar)}
 section{height:56.25vw;overflow:hidden;position:relative;scroll-snap-align:start}
 .sheet{transform-origin:top left;transform:scale(var(--size,1))}
 button{touch-action:manipulation}
-button:focus-visible,a:focus-visible,.zoom:focus-visible{outline:3px solid #df5c30;outline-offset:4px}
+button:focus-visible,a:focus-visible,.zoom:focus-visible{outline:3px solid var(--silver);outline-offset:4px}
 .pdf-play{display:none}
 .zoom{cursor:zoom-in}
 nav{position:fixed;bottom:0;left:0;right:0;height:var(--bar);padding-bottom:env(safe-area-inset-bottom,0px);background:var(--ink);color:var(--paper);border-top:1px solid #333;display:flex;justify-content:center;align-items:center;gap:clamp(22px,5vw,90px);z-index:10;font-size:12px}
 nav a,nav button{display:flex;align-items:center;gap:9px;height:100%;text-transform:uppercase;white-space:nowrap}
-a:hover,nav a[aria-current=true],.track-list button:hover,.track-list button.playing,.yt:hover span{color:var(--lemon)}
+nav a{color:var(--silver);border-bottom:3px solid transparent;border-top:3px solid transparent}
+nav a[aria-current=true]{color:var(--white);border-bottom-color:var(--silver)}
+nav a:hover{color:var(--white);border-bottom-color:var(--kings-purple)}
+.track-list button:hover,.track-list button.playing,.yt:hover span{color:var(--white);background-color:var(--kings-purple)}
+.track-list button:hover i,.track-list .playing i{color:var(--white)}
+.track-list button:hover small,.track-list button.playing small{color:var(--paper)}
+.paper :focus-visible{outline-color:var(--kings-purple)}
+.violet :focus-visible{outline-color:var(--white)}
 .listen-btn:hover,.yt:hover i{background:var(--paper)}
 .track-list button{position:relative}
-.track-list button::after{content:'';position:absolute;bottom:0;left:0;background:var(--lemon);height:2px;width:var(--progress,0%)}
-.track-list .playing i{border:0;border-left:6px solid var(--lemon);border-right:6px solid var(--lemon);width:18px;height:21px}
+.track-list button::after{content:'';position:absolute;bottom:0;left:0;background:var(--silver);height:2px;width:var(--progress,0%)}
+.track-list .playing i{border:0;border-left:6px solid var(--white);border-right:6px solid var(--white);width:18px;height:21px}
 dialog{width:min(1200px,96vw);max-width:98vw;max-height:97dvh;padding:0 14px 10px;border:0;color:var(--paper);background:transparent}
 dialog::backdrop{background:rgba(5,5,5,.97)}
 body:has(dialog[open]){overflow:hidden}
 .topline{display:flex;justify-content:space-between;align-items:center;font-size:13px;min-height:48px;gap:20px}
 .topline span{max-width:77ch}
-.topline button{color:var(--lemon);text-transform:uppercase;min-height:45px}
+.topline button{color:var(--silver);text-transform:uppercase;min-height:45px}
 #content{display:flex;justify-content:center;align-items:center}
 #content video,#content iframe{display:block;height:auto;width:min(100%,calc((95dvh - 105px) * 1.77778));aspect-ratio:16/9;background:black;max-height:calc(95dvh - 104px);border:none}
 #content img{display:block;max-height:calc(94dvh - 90px);width:auto;max-width:100%;object-fit:contain;cursor:zoom-out}
-.source-line{display:flex;justify-content:flex-end;color:var(--lemon);font-size:12px}
+.source-line{display:flex;justify-content:flex-end;color:var(--silver);font-size:12px}
 .source-line a{padding:14px 0;text-decoration:underline}
 .listen-btn{isolation:isolate;min-width:433px}
 .listen-btn.playing i{border:0;border-left:6px solid currentColor;border-right:6px solid currentColor;width:18px;height:21px}
-.listen-btn:after{content:'';display:block;position:absolute;left:0;bottom:0;width:var(--progress,0%);height:5px;background:#87558c;z-index:1}
+.listen-btn:after{content:'';display:block;position:absolute;left:0;bottom:0;width:var(--progress,0%);height:5px;background:var(--kings-purple);z-index:1}
 .listen-btn time{margin-left:auto}
-.flat:hover span{color:var(--lemon)}
+.flat:hover span,footer a:hover,.source-line a:hover{color:var(--silver)}
 @media(min-width:1000px) and (min-aspect-ratio:17/10){
  :root{--bar:calc(44px + env(safe-area-inset-bottom,0px))}
 }

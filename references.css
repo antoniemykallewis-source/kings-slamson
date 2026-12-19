@@ -1,11 +1,11 @@
 main{width:90%;max-width:1100px;margin:0 auto;padding:40px 0 65px;font-size:clamp(16px,1.65vw,21px)}
 .home,.row{display:flex;justify-content:space-between;gap:16px}
 .home{font:clamp(10px,1.1vw,15px) Ticket;text-transform:uppercase}
-a{color:var(--lemon);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+a{color:var(--silver);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 h1{font-size:clamp(50px,8vw,108px);margin:70px 0 35px;white-space:normal}
 h1 em{font-size:1.23em;letter-spacing:-.05em}
 h2{font-size:clamp(28px,4.8vw,61px);margin:60px 0 24px;white-space:normal}
-p{line-height:1.4;max-width:760px;margin:0 0 25px;color:#d4d0c9}
+p{line-height:1.4;max-width:760px;margin:0 0 25px;color:#d4dae0}
 .row{border-top:1px solid #444;padding:18px 0;align-items:baseline}
 .row b{font:clamp(18px,2vw,24px) Wide;letter-spacing:-.055em;flex:0 0 35%}
 .row div{flex:1;line-height:1.45}
